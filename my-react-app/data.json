@@ -1,0 +1,50 @@
+{
+  "routes": [
+    {
+      "id": "markham-keele",
+      "routeCode": "MK",
+      "origin": "Markham Campus",
+      "destination": "Keele Campus",
+      "label": "Markham → Keele",
+      "pickup": "Markham Campus — Bay 1",
+      "dropoff": "Keele Campus — York Blvd Stop",
+      "note": "Board at the shuttle shelter outside the main entrance."
+    },
+    {
+      "id": "keele-markham",
+      "routeCode": "K",
+      "origin": "Keele Campus",
+      "destination": "Markham Campus",
+      "label": "Keele → Markham",
+      "pickup": "Keele Campus — Student Centre",
+      "dropoff": "Markham Campus — Bay 1",
+      "note": "Board at the Student Centre shuttle zone."
+    },
+    {
+      "id": "markham-residence",
+      "routeCode": "38",
+      "origin": "Markham Campus",
+      "destination": "Markham Campus Residence",
+      "label": "Markham → Res 38",
+      "pickup": "Markham Campus — Bay 2",
+      "dropoff": "38 Simcoe Prom",
+      "note": "Residence drop-off is at the main entrance, 38 Simcoe Prom."
+    },
+    {
+      "id": "glendon-keele",
+      "routeCode": "GL",
+      "origin": "Glendon Campus",
+      "destination": "Keele Campus",
+      "label": "Glendon → Keele",
+      "pickup": "Glendon Campus — Bus Loop",
+      "dropoff": "Keele Campus — York Blvd Stop",
+      "note": "Board at the Glendon bus loop beside the main gate."
+    }
+  ],
+  "departureOffsetsMinutes": [
+    8, 30, 65, 110, 155, 210, 270, 330, 390, 450, 510, 570, 630,
+    690, 750, 810, 870, 930, 990, 1050, 1110, 1170, 1230, 1290, 1350, 1410
+  ],
+  "seatCapacities": [24, 24, 30, 24, 30, 24, 30, 24, 30, 24],
+  "prebookedSeats": [18, 10, 4, 8, 12, 3, 5, 6, 8, 4]
+}
